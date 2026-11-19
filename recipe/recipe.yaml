@@ -16,7 +16,7 @@ source:
   sha256: bd23861e9a5c9b581888a208fe639d3f33c9e62e8e8b82ec3a8203aff9205958
 
 build:
-  number: 0
+  number: 1
   skip:
     - not linux
     - cuda_compiler_version == "None"
