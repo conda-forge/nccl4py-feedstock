@@ -25,5 +25,8 @@ esac
 
 export CUDA_HOME="${BUILD_PREFIX}/${targetsDir}"
 
+# The source tarball has no .git directory, so tell setuptools-scm the version.
+export SETUPTOOLS_SCM_PRETEND_VERSION="${PKG_VERSION}"
+
 cd bindings/nccl4py
 $PYTHON -m pip install . --no-deps --no-build-isolation -vv
